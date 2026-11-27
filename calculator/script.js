@@ -48,6 +48,17 @@ window.onload = () => {
         selectedOperation = '/';
     }
 
+    document.getElementById("btn_op_sign").onclick = () => {
+        if (a === '') return;
+        if (b === '') {
+            a *= -1;
+            outputElement.innerHTML = a;
+        } else {
+            b *= -1;
+            outputElement.innerHTML = b;
+        }
+    }
+
     document.getElementById("btn_op_clear").onclick = () => {
         a = '';
         b = '';

@@ -68,6 +68,24 @@ window.onload = () => {
             outputElement.innerHTML = b;
         }
     }
+    document.getElementById("btn_op_backspace").onclick = () => {
+        if (a === '') return;
+        if (b === '') {
+            a = a.slice(0, -1);
+            if (a === '') {
+                outputElement.innerHTML = 0;
+            } else {
+                outputElement.innerHTML = a;
+            }
+        } else {
+            b = b.slice(0, -1);
+            if (b === '') {
+                outputElement.innerHTML = 0;
+            } else {
+                outputElement.innerHTML = b;
+            }
+        }
+    }
 
     document.getElementById("btn_op_clear").onclick = () => {
         a = '';

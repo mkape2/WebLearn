@@ -96,6 +96,16 @@ window.onload = () => {
             outputElement.innerHTML = b;
         }
     }
+    document.getElementById("btn_op_squaring").onclick = () => {
+        if (a === '') return;
+        if (b === '') {
+            a *= a;
+            outputElement.innerHTML = a;
+        } else {
+            b *= b;
+            outputElement.innerHTML = b;
+        }
+    }
 
     document.getElementById("btn_op_clear").onclick = () => {
         a = '';

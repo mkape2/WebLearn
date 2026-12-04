@@ -58,6 +58,16 @@ window.onload = () => {
             outputElement.innerHTML = b;
         }
     }
+    document.getElementById("btn_op_percent").onclick = () => {
+        if (a === '') return;
+        if (b === '') {
+            a /= 100;
+            outputElement.innerHTML = a;
+        } else {
+            b /= 100;
+            outputElement.innerHTML = b;
+        }
+    }
 
     document.getElementById("btn_op_clear").onclick = () => {
         a = '';

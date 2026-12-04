@@ -86,6 +86,16 @@ window.onload = () => {
             }
         }
     }
+    document.getElementById("btn_op_square_root").onclick = () => {
+        if (a === '') return;
+        if (b === '') {
+            a = Math.sqrt(a);
+            outputElement.innerHTML = a;
+        } else {
+            b = Math.sqrt(b);
+            outputElement.innerHTML = b;
+        }
+    }
 
     document.getElementById("btn_op_clear").onclick = () => {
         a = '';

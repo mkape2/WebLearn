@@ -106,6 +106,20 @@ window.onload = () => {
             outputElement.innerHTML = b;
         }
     }
+    document.getElementById("btn_op_factorial").onclick = () => {
+        if (a === '') return;
+        if (b === '') {
+            a = factorial(a);
+            outputElement.innerHTML = a;
+        } else {
+            b = factorial(b);
+            outputElement.innerHTML = b;
+        }
+
+        function factorial(n) {
+            return n <= 1 ? 1 : n * factorial(n - 1)
+        }
+    }
 
     document.getElementById("btn_op_clear").onclick = () => {
         a = '';

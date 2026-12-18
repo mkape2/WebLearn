@@ -31,6 +31,12 @@ window.onload = () => {
         }
     });
 
+    opButtons = document.querySelectorAll('[id ^= "btn_op_"]');
+
+    opButtons.forEach(button => {
+        button.addEventListener('click', equalOperation);
+    });
+
     document.getElementById("btn_op_mult").onclick = () => {
         if (a === '') return;
         selectedOperation = 'x';
@@ -129,7 +135,10 @@ window.onload = () => {
         outputElement.innerHTML = 0;
     }
     
-    document.getElementById("btn_digit_equal").onclick = () => {
+    document.getElementById("btn_digit_equal").onclick = equalOperation;
+
+
+    function equalOperation() {
         if (a === '' || b === '' || !selectedOperation) return;
         
         switch(selectedOperation) {
